@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junhyuck Kang</title>
+<meta name="description" content="강준혁 — 게임을 매체로 디지털 공간에서 이미지를 조합하는 미디어 아티스트">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#/">Junhyuck Kang</a>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="works">Works</a>
+    <a href="#/about" data-nav="about">About</a>
+  </nav>
+</header>
+
+<main id="works" class="wrap" hidden>
+  <div class="tabs" role="tablist" aria-label="Category"></div>
+  <div class="subtabs"></div>
+  <div class="grid"></div>
+</main>
+
+<main id="detail" class="wrap" hidden></main>
+
+<main id="about" class="wrap about" hidden>
+  <section class="bio">
+    <p class="lead">강준혁은 게임을 매체로 디지털 공간에서 이미지를 조합한다.</p>
+    <p>이진법적인 논리에서 시작해 복잡한 인과관계를 쌓아 시스템을 구축하며, 동시에 자신 또한 사회라는 거대한 시스템의 플레이어로서 그 원리를 탐구한다.</p>
+    <p>디지털 작업에서의 스케일은 화면의 크기를 넘어 물리적 제약이 없는 가상 공간에서 재해석된다. 이 공간에서는 무한히 많은 오브젝트와 사운드를 생성할 수 있다. AI가 생성한 이미지, 이모티콘, GIF 같은 디지털 소스는 시스템 안에서 각자의 기능에 최적화된 디자인과 고유한 질감·온도를 지닌다. 이러한 소스를 배치해 만들어지는 직관적인 이미지로 관객과 소통한다.</p>
+    <p>Junhyuck Kang uses games as a medium to assemble images in digital space. Starting from binary logic, he stacks complex chains of cause and effect into systems — while exploring, as a player himself, the principles of the larger system we call society. Unbound by the size of a screen, his virtual spaces hold endless objects and sounds; AI-generated images, emoji and GIFs each carry their own texture and temperature, arranged into intuitive images that speak directly to the audience.</p>
+  </section>
+  <aside class="facts">
+    <div><span class="k">CONTACT</span>
+      <a href="mailto:EMAIL@EXAMPLE.COM">[EMAIL]</a>
+      <a href="https://instagram.com/nmg_nuga" target="_blank" rel="noopener">Instagram @nmg_nuga</a>
+    </div>
+    <div><span class="k">EDUCATION</span><span>[학교, 전공, 연도]</span></div>
+    <div><span class="k">SELECTED EXHIBITIONS &amp; PERFORMANCES</span><span>[연도 — 제목, 장소]</span></div>
+  </aside>
+</main>
+
+<footer class="foot"><span>Junhyuck Kang — Seoul</span><span>© <span id="yr"></span></span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
